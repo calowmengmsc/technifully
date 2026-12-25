@@ -5,3 +5,5 @@
 3![eqn](https://latex.codecogs.com/svg.image?\color{white}a(t)=10^{-9})
 
 4![eqn](https://latex.codecogs.com/svg.image?\color{white}\c(t)=10^9c_0)
+
+5![eqn](https://latex.codecogs.com/svg.image?\color{white}\boxed{20\times20\times20\text{km})
