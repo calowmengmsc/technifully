@@ -8,4 +8,4 @@
 
 5![eqn](https://latex.codecogs.com/svg.image?\color{white}\boxed{20\times20\times20\text{km})
 
-6![eqn](https://latex.codecogs.com/svg.image?\color{white}\boxed{S_w=\left(\frac{aR_w}{\phi^m R_t}\right)^{1/n}} 
+6![eqn](https://latex.codecogs.com/svg.image?\color{white}\S_w=\left(\frac{aR_w}{\phi^mR_t}\right)^{1/n})   
